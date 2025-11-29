@@ -1,0 +1,38 @@
+[
+    {
+        "id": "53a58577-9781-4c77-91c4-d5a568fefb52",
+        "name": "Coca-Cola",
+        "price": "22000 so'm",
+        "capacity": "2 litr"
+    },
+    {
+        "id": "e13c6c32-d3d9-405d-adb0-adcd34e25f19",
+        "name": "Fanta",
+        "price": "16000 so'm",
+        "capacity": "1.5 litr"
+    },
+    {
+        "id": "15cc0eb9-b7d3-40b0-8b9f-5ba935ce6b5d",
+        "name": "Pepsi",
+        "price": "18000 so'm",
+        "capacity": "1.5 litr"
+    },
+    {
+        "id": "6eb4ca7f-346a-4e0e-8531-7e30c2eb16d2",
+        "name": "Flash",
+        "price": "10000 so'm",
+        "capacity": "0.5 litr"
+    },
+    {
+        "id": "8a7c8058-0619-4610-8684-3d206e8870a3",
+        "name": "Adrenaline Rush",
+        "price": "15000 so'm",
+        "capacity": "0.5 litr"
+    },
+    {
+        "id": "7e27d9d6-c6d2-412e-892f-63e60c1882f4",
+        "name": "RedBull",
+        "price": "15000 so'm",
+        "capacity": "0.5 litr"
+    }
+]
